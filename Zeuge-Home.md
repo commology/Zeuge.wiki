@@ -1,1 +1,2 @@
-Zeuge
+# Zeuge in Brief
+Zeuge is a SNS-like IoT gears and data sharing site. Users can find their boards, shields, sensors, breakouts, etc. in the devices catalogue and register their device-instances under their account.
