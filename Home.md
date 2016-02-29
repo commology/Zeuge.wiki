@@ -1,3 +1,3 @@
 Welcome to the IoT wiki!
 
-Zeuge
+[Zeuge](https://github.com/commology/IoT/wiki/Zeuge-Home)
